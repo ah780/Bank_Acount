@@ -14,5 +14,6 @@ C:\Users\user\source\repos\PracticeAdvancedC\PracticeAdvancedC\MyStringLip.h(279
 C:\Users\user\source\repos\PracticeAdvancedC\PracticeAdvancedC\MyStringLip.h(284,18): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
   (compiling source file 'Source.cpp')
   
-C:\Users\user\source\repos\PracticeAdvancedC\PracticeAdvancedC\Source.cpp(64,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\user\source\repos\PracticeAdvancedC\PracticeAdvancedC\Source.cpp(81,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\user\source\repos\PracticeAdvancedC\PracticeAdvancedC\Source.cpp(563,27): warning C4244: 'initializing': conversion from 'double' to 'short', possible loss of data
   PracticeAdvancedC.vcxproj -> C:\Users\user\source\repos\PracticeAdvancedC\x64\Debug\PracticeAdvancedC.exe
